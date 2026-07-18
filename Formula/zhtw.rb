@@ -3,8 +3,8 @@ class Zhtw < Formula
 
   desc "Traditional Chinese converter for Taiwan - 讓你的程式碼說台灣話"
   homepage "https://github.com/rajatim/zhtw"
-  url "https://files.pythonhosted.org/packages/08/00/3f0a2e7feeef46144a222878ad9e3b6a01017792c76ca87cc97b2aa40a17/zhtw-4.4.1.tar.gz"
-  sha256 "c14003b00c26a1c6095014a393577c3a103da8b6a4072234dd589142016aefd8"
+  url "https://files.pythonhosted.org/packages/2e/bb/72b6af495b79e4abe049ebadab65c60479e5ca2e52f213178b4a59615e65/zhtw-4.4.2.tar.gz"
+  sha256 "4a47033b66b8fafc233e74ce0d21202bbdbc563a3dc3ce29860fb1b70517756d"
   license "MIT"
 
   depends_on "python@3.12"
