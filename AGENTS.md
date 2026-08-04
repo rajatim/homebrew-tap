@@ -1,6 +1,6 @@
 # Homebrew Tap
 
-> **AI instruction source of truth is `AGENTS.md`** — Codex reads it natively (no import). `CLAUDE.md` / `GEMINI.md` are `@AGENTS.md` wrappers.
+> **AI instruction source of truth is `AGENTS.md`** — Codex loads it through official AGENTS discovery; its instruction docs do not define Markdown `@file` imports. `CLAUDE.md` / `GEMINI.md` are `@AGENTS.md` wrappers.
 
 Personal Homebrew tap for custom formulae.
 
@@ -48,3 +48,5 @@ When updating `zhtw` formula after a new release:
 ## Related
 
 - Main project: [zhtw](https://github.com/rajatim/zhtw)
+
+*Last Updated: 2026-08-04*
