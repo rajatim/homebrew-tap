@@ -1,0 +1,5 @@
+repo_kind: software
+
+# Homebrew requires formulae under this exact root directory.
+root_directory_allowlist:
+  - Formula
